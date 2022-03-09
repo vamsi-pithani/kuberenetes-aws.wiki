@@ -15,21 +15,21 @@ You can follow same procedure in the official  AWS document [Getting started wit
 1. Setup kubectl   
    a. Download kubectl version 1.20  
    b. Grant execution permissions to kubectl executable   
-   c. Move kubectl onto /usr/local/bin   
+   c. Move kubectl onto /usr/local/sbin   
    d. Test that your kubectl installation was successful    
    ```sh 
    curl -o kubectl https://amazon-eks.s3.us-west-2.amazonaws.com/1.19.6/2021-01-05/bin/linux/amd64/kubectl
    chmod +x ./kubectl
-   mv ./kubectl /usr/local/bin 
+   mv ./kubectl /usr/local/sbin 
    kubectl version --short --client
    ```
 2. Setup eksctl ( tool for setting up of eks)   
    a. Download and extract the latest release   
-   b. Move the extracted binary to /usr/local/bin   
+   b. Move the extracted binary to /usr/local/sbin   
    c. Test that your eksclt installation was successful   
    ```sh
    curl --silent --location "https://github.com/weaveworks/eksctl/releases/latest/download/eksctl_$(uname -s)_amd64.tar.gz" | tar xz -C /tmp
-   sudo mv /tmp/eksctl /usr/local/bin
+   sudo mv /tmp/eksctl /usr/local/sbin
    eksctl version
    ```
   
